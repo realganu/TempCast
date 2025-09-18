@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TempCast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container" role="main">
+    <h1>Weather</h1>
+
+    <form id="searchForm" autocomplete="off">
+      <label for="cityInput">City Name</label>
+      <div class="row">
+        <input
+          id="cityInput"
+          name="city"
+          type="search"
+          placeholder="e.g. Los Angeles, US"
+          required
+          minlength="1"
+          maxlength="100"
+        />
+        <button id="searchBtn" type="submit">Search</button>
+      </div>
+    </form>
+
+    <div id="status" aria-live="polite"></div>
+
+    <section id="result" hidden>
+      <h2 id="place"></h2>
+      <div id="summary"></div>
+      <ul id="details"></ul>
+    </section>
+
+    <footer>
+      <small>Data from OpenWeatherMap.</small>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
